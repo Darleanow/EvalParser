@@ -1,4 +1,4 @@
-#include "ProjectName/main.h"
+#include "EvalParser/main.h"
 
 int main(void) {
   std::cout << "Hello, World !" << std::endl;
